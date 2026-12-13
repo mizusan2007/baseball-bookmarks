@@ -1,6 +1,6 @@
 # ブックマーク
 
-`app.js` に登録している25サイトの確認用一覧です。2026年10月7日時点の登録内容です。
+`app.js` に登録している27サイトの確認用一覧です。2026年12月13日時点の登録内容です。
 
 | サイト名 | URL | リーグ | 用途カテゴリ | 用途 | お気に入り |
 | --- | --- | --- | --- | --- | --- |
@@ -22,11 +22,13 @@
 | FanGraphs Depth Charts | https://www.fangraphs.com/depthcharts.aspx?position=Team | MLB | データを深掘り | チーム別予測、デプスチャート、予測WAR | いいえ |
 | NPB Basement | https://npbbasement.com | NPB | データを深掘り | WAR、守備・打撃・投球データ | いいえ |
 | NPB Scholar | https://baseballscholar.com/ | NPB | データを深掘り | 成績、独自指標、データ比較 | いいえ |
+| DELTA（1.02） | https://1point02.jp/op/index.aspx | NPB | データを深掘り | 1軍・2軍のWAR・UZRと分析記事 | いいえ |
 | お股ニキ 投手分析 | https://moonomt.com/pitcher/frederic-tarnok/2025 | MLB | データを深掘り | 投手プロフィール、球種、球質の分析 | いいえ |
 | NPB公示 | https://npb.jp/announcement/roster/ | NPB | 公示・編成を見る | 出場選手登録・登録抹消 | いいえ |
 | Cots Contracts | https://legacy.baseballprospectus.com/compensation/cots/ | MLB | 公示・編成を見る | 契約、年俸、オプション情報 | いいえ |
 | MLB Trade Rumors | https://www.mlbtraderumors.com/ | MLB | 公示・編成を見る | 移籍、契約、ロースター関連情報 | いいえ |
 | Game Strategy Explorer | https://baseballsavant.mlb.com/game-strategy-explorer | MLB | 分析ツール | 勝利確率、得点期待値、戦術分析 | いいえ |
+| 統合守備得点計算機 | https://mizusan2007.github.io/baseball-tools/ | MLB | 分析ツール | FRV・DRS・DRPから守備得点を計算 | いいえ |
 | NPB Pitch Profile | https://npbpitchprofile-stjm6eueundydvjbqfxlbv.streamlit.app | NPB | 分析ツール | 球種、球質、投球プロフィール | いいえ |
 | NPB Bat Profile | https://npbbatprofile-7knoehzqmixokxxxj2weeq.streamlit.app | NPB | 分析ツール | 打撃プロフィール、打球データ | いいえ |
 

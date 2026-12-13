@@ -19,17 +19,19 @@ const bookmarks = [
   { id: "fangraphs-depth-charts", name: "FanGraphs Depth Charts", url: "https://www.fangraphs.com/depthcharts.aspx?position=Team", league: "MLB", category: "データを深掘り", description: "チーム別予測、デプスチャート、予測WAR", tags: ["予測", "WAR", "デプス"], favorite: false, icon: "DC" },
   { id: "npb-basement", name: "NPB Basement", url: "https://npbbasement.com", league: "NPB", category: "データを深掘り", description: "NPBのWAR、守備・打撃・投球データ", tags: ["WAR", "守備", "分析"], favorite: false, icon: "NB" },
   { id: "npb-scholar", name: "NPB Scholar", url: "https://baseballscholar.com/", league: "NPB", category: "データを深掘り", description: "NPBの成績、独自指標、データ比較", tags: ["分析", "指標", "データ"], favorite: false, icon: "NS" },
+  { id: "delta-102", name: "DELTA（1.02）", url: "https://1point02.jp/op/index.aspx", league: "NPB", category: "データを深掘り", description: "1軍・2軍のWAR・UZRと分析記事", tags: ["守備", "セイバーメトリクス", "デルタ", "1.02"], favorite: false, icon: "Δ" },
   { id: "omata-pitcher-analysis", name: "お股ニキ 投手分析", url: "https://moonomt.com/pitcher/frederic-tarnok/2025", league: "MLB", category: "データを深掘り", description: "投手プロフィール、球種、球質の分析", tags: ["投手", "球種", "球質"], favorite: false, icon: "OM" },
   { id: "npb-roster-announcement", name: "NPB公示", url: "https://npb.jp/announcement/roster/", league: "NPB", category: "公示・編成を見る", description: "出場選手登録・登録抹消の公式公示", tags: ["公示", "登録", "抹消", "公式"], favorite: false, icon: "公" },
   { id: "cots-contracts", name: "Cots Contracts", url: "https://legacy.baseballprospectus.com/compensation/cots/", league: "MLB", category: "公示・編成を見る", description: "MLB選手の契約、年俸、オプション情報", tags: ["契約", "年俸", "編成"], favorite: false, icon: "C" },
   { id: "mlb-trade-rumors", name: "MLB Trade Rumors", url: "https://www.mlbtraderumors.com/", league: "MLB", category: "公示・編成を見る", description: "移籍、契約、ロースター関連情報", tags: ["移籍", "契約", "ニュース"], favorite: false, icon: "TR" },
   { id: "game-strategy-explorer", name: "Game Strategy Explorer", url: "https://baseballsavant.mlb.com/game-strategy-explorer", league: "MLB", category: "分析ツール", description: "勝利確率、得点期待値、試合状況別の戦術分析", tags: ["戦術", "勝利確率", "得点期待値"], favorite: false, icon: "GS" },
+  { id: "fielding-runs", name: "統合守備得点計算機", url: "https://mizusan2007.github.io/baseball-tools/", league: "MLB", category: "分析ツール", description: "FRV・DRS・DRPから守備得点を計算", tags: ["守備", "計算機", "Statcast", "ポジション"], favorite: false, icon: "FR" },
   { id: "npb-pitch-profile", name: "NPB Pitch Profile", url: "https://npbpitchprofile-stjm6eueundydvjbqfxlbv.streamlit.app", league: "NPB", category: "分析ツール", description: "投手の球種、球質、投球プロフィール", tags: ["投手", "球種", "球質"], favorite: false, icon: "P" },
   { id: "npb-bat-profile", name: "NPB Bat Profile", url: "https://npbbatprofile-7knoehzqmixokxxxj2weeq.streamlit.app", league: "NPB", category: "分析ツール", description: "打者の打撃プロフィールと打球データ", tags: ["打者", "打球", "分析"], favorite: false, icon: "B" }
 ];
 
 const categories = [
-  { name: "すべて", icon: "ALL", description: "全25サイト", accent: "#63a7ff" },
+  { name: "すべて", icon: "ALL", description: "全27サイト", accent: "#63a7ff" },
   { name: "試合を見る", icon: "▶", description: "配信・映像", accent: "#f15963" },
   { name: "今日を追う", icon: "◉", description: "速報・ニュース", accent: "#63a7ff" },
   { name: "選手を調べる", icon: "名", description: "選手検索", accent: "#55c7b0" },
