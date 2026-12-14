@@ -16,6 +16,7 @@ const bookmarks = [
   { id: "fangraphs", name: "FanGraphs", url: "https://www.fangraphs.com/", league: "MLB", category: "データを深掘り", description: "セイバーメトリクス、選手成績、分析記事", tags: ["WAR", "セイバー", "分析"], favorite: false, icon: "FG" },
   { id: "baseball-savant", name: "Baseball Savant", url: "https://baseballsavant.mlb.com/", league: "MLB", category: "データを深掘り", description: "Statcastデータ、検索、可視化", tags: ["Statcast", "分析", "打球"], favorite: false, icon: "BS" },
   { id: "tjstats", name: "TJStats", url: "https://tjstats.ca/", league: "MLB", category: "データを深掘り", description: "MLB・MiLBの高度なデータと成績分析", tags: ["分析", "MiLB", "Stuff+"], favorite: false, icon: "TJ" },
+  { id: "louisanalysis", name: "LouisAnalysis", url: "https://louisanalysis.be/", league: "MLB/NPB", category: "データを深掘り", description: "MLB・MiLB・NPBの選手データと若手有望株の評価", tags: ["分析", "プロスペクト", "Louis Analysis", "成績予測", "球種", "Pitch Visualiser"], favorite: false, icon: "LA" },
   { id: "fangraphs-depth-charts", name: "FanGraphs Depth Charts", url: "https://www.fangraphs.com/depthcharts.aspx?position=Team", league: "MLB", category: "データを深掘り", description: "チーム別予測、デプスチャート、予測WAR", tags: ["予測", "WAR", "デプス"], favorite: false, icon: "DC" },
   { id: "npb-basement", name: "NPB Basement", url: "https://npbbasement.com", league: "NPB", category: "データを深掘り", description: "NPBのWAR、守備・打撃・投球データ", tags: ["WAR", "守備", "分析"], favorite: false, icon: "NB" },
   { id: "npb-scholar", name: "NPB Scholar", url: "https://baseballscholar.com/", league: "NPB", category: "データを深掘り", description: "NPBの成績、独自指標、データ比較", tags: ["分析", "指標", "データ"], favorite: false, icon: "NS" },
@@ -31,7 +32,7 @@ const bookmarks = [
 ];
 
 const categories = [
-  { name: "すべて", icon: "ALL", description: "全27サイト", accent: "#63a7ff" },
+  { name: "すべて", icon: "ALL", description: "全28サイト", accent: "#63a7ff" },
   { name: "試合を見る", icon: "▶", description: "配信・映像", accent: "#f15963" },
   { name: "今日を追う", icon: "◉", description: "速報・ニュース", accent: "#63a7ff" },
   { name: "選手を調べる", icon: "名", description: "選手検索", accent: "#55c7b0" },
@@ -67,7 +68,7 @@ function linkMarkup(bookmark, className = "bookmark-card") {
     <a class="${className}" href="${escapeHtml(bookmark.url)}" target="_blank" rel="noopener noreferrer" data-bookmark-id="${bookmark.id}" style="--accent:${getCategoryAccent(bookmark.category)}">
       <span class="letter-icon" aria-hidden="true">${escapeHtml(bookmark.icon)}</span>
       <span class="link-copy">
-        <span class="link-meta"><span class="league-badge league-badge--${bookmark.league.toLowerCase()}">${bookmark.league}</span><span>${escapeHtml(bookmark.category)}</span></span>
+        <span class="link-meta">${bookmark.league.split("/").map(league => `<span class="league-badge league-badge--${league.toLowerCase()}">${league}</span>`).join("")}<span>${escapeHtml(bookmark.category)}</span></span>
         <strong>${escapeHtml(bookmark.name)}</strong><small>${escapeHtml(bookmark.description)}</small>
       </span><span class="external-arrow" aria-hidden="true">↗</span>
     </a>`;
@@ -100,7 +101,7 @@ function getFilteredBookmarks() {
   return bookmarks.filter((bookmark) => {
     if (isDefault && bookmark.favorite) return false;
     if (state.category !== "すべて" && bookmark.category !== state.category) return false;
-    if (state.league !== "ALL" && bookmark.league !== state.league) return false;
+    if (state.league !== "ALL" && !bookmark.league.split("/").includes(state.league)) return false;
     if (!query) return true;
     return normalize([bookmark.name, bookmark.description, bookmark.category, bookmark.league, ...bookmark.tags].join(" ")).includes(query);
   });

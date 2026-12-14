@@ -8,7 +8,7 @@ NPB・MLBの配信、試合情報、成績、セイバーメトリクス、契�
 
 ## 現在のサイト
 
-- 登録サイト: 27件
+- 登録サイト: 28件
 - お気に入り: MLB.TV、パ・リーグ.com
 - 表示分類: 試合を見る、今日を追う、選手を調べる、成績を見る、データを深掘り、公示・編成を見る、分析ツール
 - リーグ表示: 各カードのMLB・NPBバッジ
@@ -84,6 +84,7 @@ NPB・MLBの配信、試合情報、成績、セイバーメトリクス、契�
 | [FanGraphs](https://www.fangraphs.com/) | MLB | MLBの選手成績をWARなどの指標で比較し、関連記事を読む。 |
 | [Baseball Savant](https://baseballsavant.mlb.com/) | MLB | Statcastで投球・打球データを調べ、分布や傾向を見る。 |
 | [TJStats](https://tjstats.ca/) | MLB | MLBとマイナーのデータを調べる。投手の球質評価を探すときは「Stuff+」。 |
+| [LouisAnalysis](https://louisanalysis.be/) | MLB/NPB | MiLBの有望株の評価や成績予測を調べる。MLB・NPBの選手データや投球の3D表示も確認できる。 |
 | [FanGraphs Depth Charts](https://www.fangraphs.com/depthcharts.aspx?position=Team) | MLB | チームごとの戦力や予測WARを見る。シーズンの実績値とは区別する。 |
 | [NPB Basement](https://npbbasement.com) | NPB | NPBの選手評価を打撃・守備・投球の各データから調べる。 |
 | [NPB Scholar](https://baseballscholar.com/) | NPB | 移転先のBaseball Scholarで選手成績や独自指標を比較する。ポータルには旧名で登録。 |
@@ -113,7 +114,7 @@ NPB・MLBの配信、試合情報、成績、セイバーメトリクス、契�
 | --- | --- |
 | `index.html` | ページ構造、メタ情報、JavaScript無効時の主要リンク |
 | `styles.css` | 用途ランチャー、コンパクトカード、レスポンシブ表示、ナビゲーション |
-| `app.js` | 27件のブックマークデータ、検索、絞り込み、最近開いた履歴 |
+| `app.js` | 28件のブックマークデータ、検索、絞り込み、最近開いた履歴 |
 | `apple-touch-icon.png` | iPhoneホーム画面およびfavicon用の180×180アイコン |
 | `bookmarks.md` | 登録内容を確認するための人間向け一覧 |
 | `proposals.md` | 未承認の追加・変更候補。HTMLには未反映 |
@@ -128,7 +129,7 @@ NPB・MLBの配信、試合情報、成績、セイバーメトリクス、契�
 
 1. `app.js` の `bookmarks` 配列へ項目を追加、変更、削除する。
 2. `id` は重複しない英数字、`url` はHTTPSを使用する。
-3. `category` は既存7分類から選び、`league` は `MLB` または `NPB` とする。
+3. `category` は既存7分類から選び、`league` は `MLB`、`NPB`、両方に表示する場合は `MLB/NPB` とする。
 4. [ブックマーク一覧](bookmarks.md)とこのREADMEの用途別ガイドを同期する。件数が変わったら `index.html`、`app.js`、READMEの固定表記も更新する。
 5. `CHANGELOG.md` に変更理由を記録する。
 6. 検索、絞り込み、390px・768px・1440pxの表示を確認する。

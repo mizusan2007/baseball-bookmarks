@@ -1,6 +1,6 @@
 # ブックマーク
 
-`app.js` に登録している27サイトの確認用一覧です。2026年12月13日時点の登録内容です。
+`app.js` に登録している28サイトの確認用一覧です。2026年12月15日時点の登録内容です。
 
 | サイト名 | URL | リーグ | 用途カテゴリ | 用途 | お気に入り |
 | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | FanGraphs | https://www.fangraphs.com/ | MLB | データを深掘り | セイバーメトリクス、選手成績、分析記事 | いいえ |
 | Baseball Savant | https://baseballsavant.mlb.com/ | MLB | データを深掘り | Statcastデータ、検索、可視化 | いいえ |
 | TJStats | https://tjstats.ca/ | MLB | データを深掘り | MLB・MiLBの高度なデータ分析 | いいえ |
+| LouisAnalysis | https://louisanalysis.be/ | MLB/NPB | データを深掘り | MLB・MiLB・NPBの選手データ、プロスペクト評価 | いいえ |
 | FanGraphs Depth Charts | https://www.fangraphs.com/depthcharts.aspx?position=Team | MLB | データを深掘り | チーム別予測、デプスチャート、予測WAR | いいえ |
 | NPB Basement | https://npbbasement.com | NPB | データを深掘り | WAR、守備・打撃・投球データ | いいえ |
 | NPB Scholar | https://baseballscholar.com/ | NPB | データを深掘り | 成績、独自指標、データ比較 | いいえ |
